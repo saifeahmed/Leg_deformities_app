@@ -1,0 +1,2 @@
+D:/projects mobile apps/My Apps/leg_deformities/android/app/.cxx/Debug/6x3g2r3w/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/projects mobile apps/My Apps/leg_deformities/android/app/.cxx/Debug/6x3g2r3w/armeabi-v7a/CMakeFiles/rebuild_cache.dir
