@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # leg_def
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# -leg-deformities-app
+>>>>>>> fe6a0ed5ebc713ebc8f9a95a15a09a4261b40f4d
