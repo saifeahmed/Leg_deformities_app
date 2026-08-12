@@ -2,9 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../core/constants/routes.dart';
 
-/// The Home / Report / Profile bottom nav bar, previously copy-pasted
-/// identically across `home_page.dart`, `histroy_screen.dart`, and
-/// `profile_screen.dart`.
 class MainBottomNav extends StatelessWidget {
   const MainBottomNav({super.key, required this.currentIndex});
 

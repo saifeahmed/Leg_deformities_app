@@ -3,12 +3,6 @@ import 'package:video_player/video_player.dart';
 
 import '../../../data/models/exercise.dart';
 
-/// NOTE: this stays a plain StatefulWidget rather than a Cubit-backed
-/// screen. The video controller is ephemeral widget state tied 1:1 to
-/// this screen's lifecycle (created in initState, disposed in
-/// dispose) — it isn't shared, isn't business logic, and nothing else
-/// in the app needs to read it. Wrapping it in a Cubit would just add
-/// indirection for no benefit; local State is the right tool here.
 class ExerciseDetailScreen extends StatefulWidget {
   final Exercise exercise;
 

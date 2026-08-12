@@ -1,5 +1,3 @@
-/// Named routes, centralized instead of one `static String id` per
-/// screen class scattered across files.
 class Routes {
   const Routes._();
 

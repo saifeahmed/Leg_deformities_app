@@ -1,5 +1,3 @@
-/// A single classification result returned by the detection API,
-/// e.g. `{"class": "BowLeg"}`.
 class ClassPrediction {
   final String className;
 

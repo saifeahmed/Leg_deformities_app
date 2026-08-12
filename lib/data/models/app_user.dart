@@ -1,5 +1,3 @@
-/// Basic profile info stored in the `users` Firestore collection,
-/// separate from the FirebaseAuth user record.
 class AppUser {
   final String uid;
   final String? name;

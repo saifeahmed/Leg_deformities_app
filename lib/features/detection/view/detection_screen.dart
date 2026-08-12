@@ -9,13 +9,6 @@ import '../cubit/detection_cubit.dart';
 import '../cubit/detection_state.dart';
 import 'detection_result_config.dart';
 
-/// Shared UI for "pick a photo -> run detection -> show a result
-/// dialog" screens. Previously `acl_detect.dart` and
-/// `leg_def_detect.dart` were near-identical copies of this same
-/// screen; now there's one implementation, and each detection type
-/// supplies only what actually differs: copy, the backend endpoint,
-/// the Firestore category label, and how each predicted class should
-/// be presented.
 class DetectionScreen extends StatelessWidget {
   const DetectionScreen({
     super.key,
@@ -38,11 +31,8 @@ class DetectionScreen extends StatelessWidget {
   final Uri endpoint;
   final String category;
 
-  /// className -> how to present it in the result dialog.
   final Map<String, DetectionResultConfig> resultConfigs;
 
-  /// Shown when the backend returns a class this screen doesn't
-  /// recognize.
   final DetectionResultConfig unknownResultConfig;
 
   @override
@@ -245,7 +235,8 @@ class _DetectionView extends StatelessWidget {
                           borderRadius: BorderRadius.circular(14),
                         ),
                       ),
-                      onPressed: () => context.read<DetectionCubit>().classify(),
+                      onPressed: () =>
+                          context.read<DetectionCubit>().classify(),
                       child: Text(detectButtonLabel),
                     ),
                   ),

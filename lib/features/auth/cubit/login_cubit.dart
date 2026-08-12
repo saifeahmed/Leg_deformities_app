@@ -4,8 +4,6 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../data/repositories/auth_repository.dart';
 import 'login_state.dart';
 
-/// ViewModel for [LoginScreen]. Holds no BuildContext / widgets —
-/// the view only reacts to [LoginState] and calls [login].
 class LoginCubit extends Cubit<LoginState> {
   LoginCubit({required AuthRepository authRepository})
       : _authRepository = authRepository,

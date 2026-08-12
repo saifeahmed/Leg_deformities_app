@@ -16,9 +16,6 @@ import 'features/information/view/information_screen.dart';
 import 'features/profile/view/profile_screen.dart';
 import 'features/welcome/view/welcome_screen.dart';
 
-/// Root widget. Repositories are provided once at the top so every
-/// Cubit further down the tree can read them via `context.read<T>()`
-/// without each screen constructing its own Firebase/HTTP clients.
 class LegDeformitiesApp extends StatelessWidget {
   const LegDeformitiesApp({super.key});
 

@@ -1,8 +1,5 @@
 import 'package:firebase_auth/firebase_auth.dart';
 
-/// Wraps [FirebaseAuth] so Cubits never talk to Firebase directly.
-/// This is the only class that should import `firebase_auth` outside
-/// of this file (besides the repository itself).
 class AuthRepository {
   AuthRepository({FirebaseAuth? firebaseAuth})
       : _firebaseAuth = firebaseAuth ?? FirebaseAuth.instance;

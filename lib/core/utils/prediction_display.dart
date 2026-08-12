@@ -1,8 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// Formatting helpers for a raw ML class label (e.g. "BowLeg",
-/// "healthy"). Previously copy-pasted in both `home_page.dart` and
-/// `histroy_screen.dart` — now lives in one place.
 class PredictionDisplay {
   const PredictionDisplay._();
 

@@ -1,12 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// Detection-type selector card shown on the Home screen
-/// (e.g. "Leg Deformities", "ACL Analysis").
-///
-/// NOTE: kept the original `buildCard1` name to minimize churn for
-/// anything referencing it, even though it should really be
-/// PascalCase like a normal widget class — rename freely if you'd
-/// like, it's just a class name.
 class buildCard1 extends StatelessWidget {
   const buildCard1({
     super.key,

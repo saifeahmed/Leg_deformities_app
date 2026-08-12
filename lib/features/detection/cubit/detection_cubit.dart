@@ -7,12 +7,6 @@ import '../../../data/repositories/auth_repository.dart';
 import '../../../data/repositories/prediction_repository.dart';
 import 'detection_state.dart';
 
-/// ViewModel shared by the ACL and Leg-Deformity detection screens.
-/// Previously this whole flow (pick image -> POST to Flask -> save to
-/// Firestore -> show a result dialog) was copy-pasted almost verbatim
-/// between `acl_detect.dart` and `leg_def_detect.dart`, differing only
-/// in the endpoint URL and the Firestore `category` label. Both
-/// screens now construct this same Cubit with different config.
 class DetectionCubit extends Cubit<DetectionState> {
   DetectionCubit({
     required PredictionRepository predictionRepository,

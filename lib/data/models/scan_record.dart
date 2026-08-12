@@ -2,8 +2,6 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 
 import 'class_prediction.dart';
 
-/// A saved detection result, as stored in the `predictions` Firestore
-/// collection and displayed on the Home, History screens.
 class ScanRecord {
   final String id;
   final String userId;
@@ -19,7 +17,6 @@ class ScanRecord {
     required this.timestamp,
   });
 
-  /// Top (first) predicted class, or 'Unknown' if none were returned.
   String get topClass =>
       predictions.isNotEmpty ? predictions.first.className : 'Unknown';
 

@@ -26,11 +26,6 @@ class RegisterCubit extends Cubit<RegisterState> {
       final credential =
           await _authRepository.register(email: email, password: password);
 
-      // NOTE: the original register_screen.dart also wrote the raw
-      // password into the Firestore `users` document. That's a
-      // security issue (plaintext password at rest) independent of
-      // the MVVM refactor, so it's intentionally dropped here —
-      // Firebase Auth already owns the password.
       await _userRepository.saveUserData(
         uid: credential.user!.uid,
         data: {'email': email, 'name': name},

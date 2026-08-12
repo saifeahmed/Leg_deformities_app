@@ -7,7 +7,6 @@ import 'package:http/http.dart' as http;
 import '../models/class_prediction.dart';
 import '../models/scan_record.dart';
 
-/// Thrown when the detection API call fails or returns nothing usable.
 class PredictionException implements Exception {
   final String message;
   const PredictionException(this.message);
@@ -15,9 +14,6 @@ class PredictionException implements Exception {
   String toString() => message;
 }
 
-/// Wraps both calls to the external ML detection API and reads/writes
-/// of the `predictions` Firestore collection. This is what used to be
-/// duplicated across `acl_detect.dart` and `leg_def_detect.dart`.
 class PredictionRepository {
   PredictionRepository({FirebaseFirestore? firestore, http.Client? client})
       : _firestore = firestore ?? FirebaseFirestore.instance,
@@ -29,8 +25,6 @@ class PredictionRepository {
   CollectionReference<Map<String, dynamic>> get _predictions =>
       _firestore.collection('predictions');
 
-  /// Uploads [imageFile] to [endpoint] and returns the parsed class
-  /// predictions. Throws [PredictionException] on any failure.
   Future<List<ClassPrediction>> classifyImage({
     required Uri endpoint,
     required File imageFile,
@@ -82,7 +76,8 @@ class PredictionRepository {
   }
 
   Future<int> countForUser(String userId) async {
-    final snapshot = await _predictions.where('userId', isEqualTo: userId).get();
+    final snapshot =
+        await _predictions.where('userId', isEqualTo: userId).get();
     return snapshot.docs.length;
   }
 
@@ -95,7 +90,8 @@ class PredictionRepository {
   }
 
   Future<void> deleteAllForUser(String userId) async {
-    final snapshot = await _predictions.where('userId', isEqualTo: userId).get();
+    final snapshot =
+        await _predictions.where('userId', isEqualTo: userId).get();
     for (final doc in snapshot.docs) {
       await doc.reference.delete();
     }

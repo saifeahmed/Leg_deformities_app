@@ -19,7 +19,6 @@ class DetectionState extends Equatable {
     this.errorMessage,
   });
 
-  /// Top predicted class, or null if there's no result yet.
   String? get topClass =>
       predictions.isNotEmpty ? predictions.first.className : null;
 
